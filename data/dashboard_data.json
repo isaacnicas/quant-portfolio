@@ -1,10 +1,10 @@
 {
   "close_date": "2026-12-03",
-  "captured_at": "2026-12-04T05:21:48.920229-05:00",
-  "last_updated": "2026-12-04T05:21:48.920229-05:00",
-  "daily_pnl": -0.676,
+  "captured_at": "2026-12-04T05:26:24.193183-05:00",
+  "last_updated": "2026-12-04T05:26:24.193183-05:00",
+  "daily_pnl": -0.668,
   "prev_close_date": "2026-12-02",
-  "nav": 83.847,
+  "nav": 83.854,
   "inception_nav": 100.0,
   "nav_history": [
     {
@@ -329,7 +329,7 @@
     },
     {
       "date": "2026-12-04",
-      "nav": 83.847
+      "nav": 83.854
     }
   ],
   "positions": [
@@ -371,12 +371,12 @@
     },
     {
       "symbol": "VOO",
-      "weight": 0.8717,
+      "weight": 0.8713,
       "signal": 0.0,
-      "unrealized_pct": -4.335
+      "unrealized_pct": -4.332
     }
   ],
-  "gross_exposure": 0.9165,
+  "gross_exposure": 0.9161,
   "weight_basis": "base_ccy",
   "sizing_regime": {
     "switch_date": "2026-11-03",
@@ -398,7 +398,7 @@
   "multi_strategy": {
     "date": "2026-12-03",
     "close_date": "2026-12-03",
-    "captured_at": "2026-12-04T10:21:50.798097+00:00",
+    "captured_at": "2026-12-04T10:26:26.125272+00:00",
     "active_sleeves": [
       "Trend",
       "MeanReversion",
@@ -453,7 +453,7 @@
       }
     },
     "portfolio_risk": {
-      "timestamp": "2026-12-04T04:21:23.327025",
+      "timestamp": "2026-12-04T04:26:02.035306",
       "date": "2026-12-04",
       "vol_scalar": 1.0796,
       "portfolio_vol_ex_ante": 0.1019,
@@ -510,12 +510,12 @@
       "erc_obs_count": 0,
       "obs_schema": 2,
       "nav_source": "C:\\QuantTrading\\private\\dashboard_data.json",
-      "nav_date": "2026-12-02",
-      "nav_age_days": 2
+      "nav_date": "2026-12-04",
+      "nav_age_days": 0
     },
     "threshold_alerts": [],
     "pipeline_alert": null,
-    "last_updated": "2026-12-04T10:21:50.798143+00:00"
+    "last_updated": "2026-12-04T10:26:26.125288+00:00"
   },
   "signals": {
     "date": "2026-12-04",
