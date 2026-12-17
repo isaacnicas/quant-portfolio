@@ -1,10 +1,10 @@
 {
-  "close_date": "2026-12-07",
-  "captured_at": "2026-12-07T17:16:26.635120-05:00",
-  "last_updated": "2026-12-07T17:16:26.635120-05:00",
-  "daily_pnl": -0.378,
-  "prev_close_date": "2026-12-04",
-  "nav": 82.626,
+  "close_date": "2026-12-16",
+  "captured_at": "2026-12-16T19:58:10.676475-05:00",
+  "last_updated": "2026-12-16T19:58:10.676475-05:00",
+  "daily_pnl": -2.857,
+  "prev_close_date": "2026-12-07",
+  "nav": 79.769,
   "inception_nav": 100.0,
   "nav_history": [
     {
@@ -334,53 +334,57 @@
     {
       "date": "2026-12-07",
       "nav": 82.626
+    },
+    {
+      "date": "2026-12-16",
+      "nav": 79.769
     }
   ],
   "positions": [
     {
-      "symbol": "FXY",
-      "weight": 0.0085,
-      "signal": 0.532,
-      "unrealized_pct": -0.015
-    },
-    {
-      "symbol": "IEF",
-      "weight": 0.0147,
-      "signal": 0.435,
-      "unrealized_pct": 0.013
-    },
-    {
       "symbol": "EWJ",
       "weight": 0.0005,
-      "signal": 0.353,
-      "unrealized_pct": -0.002
-    },
-    {
-      "symbol": "TLT",
-      "weight": 0.0045,
-      "signal": 0.217,
-      "unrealized_pct": 0.006
+      "signal": 0.574,
+      "unrealized_pct": -0.004
     },
     {
       "symbol": "SPY",
-      "weight": 0.0138,
-      "signal": 0.146,
-      "unrealized_pct": -0.094
+      "weight": 0.014,
+      "signal": 0.458,
+      "unrealized_pct": -0.147
+    },
+    {
+      "symbol": "FXY",
+      "weight": 0.0089,
+      "signal": 0.264,
+      "unrealized_pct": -0.026
+    },
+    {
+      "symbol": "IEF",
+      "weight": 0.0156,
+      "signal": 0.234,
+      "unrealized_pct": 0.026
+    },
+    {
+      "symbol": "TLT",
+      "weight": 0.0047,
+      "signal": 0.123,
+      "unrealized_pct": 0.01
     },
     {
       "symbol": "IWM",
       "weight": 0.0033,
-      "signal": 0.042,
-      "unrealized_pct": -0.006
+      "signal": 0.046,
+      "unrealized_pct": -0.022
     },
     {
       "symbol": "VOO",
-      "weight": 0.867,
+      "weight": 0.8825,
       "signal": 0.0,
-      "unrealized_pct": -5.9
+      "unrealized_pct": -9.227
     }
   ],
-  "gross_exposure": 0.9123,
+  "gross_exposure": 0.9295,
   "weight_basis": "base_ccy",
   "sizing_regime": {
     "switch_date": "2026-11-03",
@@ -389,10 +393,10 @@
     "current": "usd_nav_cap_1.0"
   },
   "regime": {
-    "regime_scalar": 0.728,
-    "raw_bull_score": 0.32,
+    "regime_scalar": 0.624,
+    "raw_bull_score": 0.06,
     "leverage_scalar": 0.8,
-    "fast_exit_triggered": false,
+    "fast_exit_triggered": true,
     "regime_state": "bear",
     "bull_threshold": 0.55,
     "bull_leverage": 0.8,
@@ -400,9 +404,9 @@
     "max_leverage": 1.0
   },
   "multi_strategy": {
-    "date": "2026-12-07",
-    "close_date": "2026-12-07",
-    "captured_at": "2026-12-07T22:16:27.642965+00:00",
+    "date": "2026-12-16",
+    "close_date": "2026-12-16",
+    "captured_at": "2026-12-17T00:58:13.253011+00:00",
     "active_sleeves": [
       "Trend",
       "MeanReversion",
@@ -430,21 +434,21 @@
       }
     ],
     "gate_state": {
-      "date": "2026-12-07",
-      "spot_vix": 23.26,
-      "vix_200dma": 18.85,
-      "f1": 23.26,
-      "f2": 23.8,
-      "contango_pct": 2.32,
-      "vix_3d_change_pct": 26.55,
+      "date": "2026-12-16",
+      "spot_vix": 23.77,
+      "vix_200dma": 18.97,
+      "f1": 23.77,
+      "f2": 24.5,
+      "contango_pct": 3.07,
+      "vix_3d_change_pct": 2.24,
       "gate_1_backwardation": true,
       "gate_2_level": true,
-      "gate_3_shock": true,
+      "gate_3_shock": false,
       "any_gate_active": true,
       "in_confirmation": false,
       "g1_clear_days": 0,
       "g2_clear_days": 0,
-      "g3_clear_days": 0,
+      "g3_clear_days": 1,
       "ism_pmi": null,
       "credit_spread": null,
       "yield_curve": null,
@@ -457,17 +461,17 @@
       }
     },
     "portfolio_risk": {
-      "timestamp": "2026-12-07T16:16:02.465539",
-      "date": "2026-12-07",
-      "vol_scalar": 1.033,
-      "portfolio_vol_ex_ante": 0.1065,
+      "timestamp": "2026-12-16T18:57:40.182474",
+      "date": "2026-12-16",
+      "vol_scalar": 1.0204,
+      "portfolio_vol_ex_ante": 0.1078,
       "sleeve_weights": {
         "Trend": 0.5,
         "MeanReversion": 0.5
       },
       "risk_contributions": {
-        "Trend": 0.1901,
-        "MeanReversion": 0.8099
+        "Trend": 0.1883,
+        "MeanReversion": 0.8117
       },
       "insufficient_history": {
         "MeanReversion": false,
@@ -476,20 +480,20 @@
       },
       "sleeve_metrics": {
         "MeanReversion": {
-          "vol_21d": 0.213,
-          "sharpe_21d": -2.0432,
+          "vol_21d": 0.2156,
+          "sharpe_21d": -1.0682,
           "max_dd_21d": -0.0494,
-          "hit_rate_21d": 0.4286
+          "hit_rate_21d": 0.4762
         },
         "VRP": {
-          "vol_21d": 0.1456,
-          "sharpe_21d": -2.4011,
+          "vol_21d": 0.0449,
+          "sharpe_21d": 2.76,
           "max_dd_21d": -0.0055,
           "hit_rate_21d": 0.0952
         }
       },
       "correlations": {
-        "MeanReversion_vs_VRP": 0.2077
+        "MeanReversion_vs_VRP": 0.1974
       },
       "redundancy_flags": {
         "MeanReversion": {
@@ -514,192 +518,192 @@
       "erc_obs_count": 0,
       "obs_schema": 2,
       "nav_source": "C:\\QuantTrading\\private\\dashboard_data.json",
-      "nav_date": "2026-12-04",
-      "nav_age_days": 3
+      "nav_date": "2026-12-07",
+      "nav_age_days": 9
     },
     "threshold_alerts": [],
     "pipeline_alert": null,
-    "last_updated": "2026-12-07T22:16:27.642977+00:00"
+    "last_updated": "2026-12-17T00:58:13.253042+00:00"
   },
   "signals": {
-    "date": "2026-12-07",
+    "date": "2026-12-16",
     "trend": {
       "tickers": [
         {
-          "ticker": "FXY",
-          "target_weight": 0.2889,
-          "raw_signal": 0.5322
-        },
-        {
-          "ticker": "IEF",
-          "target_weight": 0.2354,
-          "raw_signal": 0.4353
-        },
-        {
           "ticker": "EWJ",
-          "target_weight": 0.139,
-          "raw_signal": 0.3532
+          "target_weight": 0.1264,
+          "raw_signal": 0.5739
         },
         {
           "ticker": "SPY",
-          "target_weight": 0.068,
-          "raw_signal": 0.1457
+          "target_weight": 0.1169,
+          "raw_signal": 0.4575
+        },
+        {
+          "ticker": "FXY",
+          "target_weight": 0.1089,
+          "raw_signal": 0.264
+        },
+        {
+          "ticker": "IEF",
+          "target_weight": 0.0921,
+          "raw_signal": 0.234
         },
         {
           "ticker": "TLT",
-          "target_weight": 0.0639,
-          "raw_signal": 0.2171
-        },
-        {
-          "ticker": "IWM",
-          "target_weight": 0.0217,
-          "raw_signal": 0.0424
+          "target_weight": 0.0271,
+          "raw_signal": 0.123
         },
         {
           "ticker": "QQQ",
           "target_weight": 0.0,
-          "raw_signal": -0.1836
+          "raw_signal": -0.1721
+        },
+        {
+          "ticker": "IWM",
+          "target_weight": 0.0,
+          "raw_signal": 0.0463
         },
         {
           "ticker": "XLK",
           "target_weight": 0.0,
-          "raw_signal": -0.393
+          "raw_signal": -0.4812
         },
         {
           "ticker": "SMH",
           "target_weight": 0.0,
-          "raw_signal": -0.5879
+          "raw_signal": -0.5905
         },
         {
           "ticker": "EEM",
           "target_weight": 0.0,
-          "raw_signal": -0.2814
+          "raw_signal": -0.3779
         },
         {
           "ticker": "GLD",
           "target_weight": 0.0,
-          "raw_signal": -0.58
+          "raw_signal": -0.3173
         },
         {
           "ticker": "FXE",
           "target_weight": 0.0,
-          "raw_signal": -0.2564
+          "raw_signal": -0.2235
         }
       ]
     },
     "mean_reversion": {
       "tickers": [
         {
-          "ticker": "HD",
-          "target_weight": -0.0025,
-          "z_score": 1.0364294220573733
-        },
-        {
           "ticker": "AAPL",
           "target_weight": -0.0025,
-          "z_score": 0.6376047462285349
+          "z_score": -2.6296423159934976
         },
         {
           "ticker": "WMT",
           "target_weight": -0.0025,
-          "z_score": 0.5919955106908977
+          "z_score": -0.5964671519449604
+        },
+        {
+          "ticker": "HD",
+          "target_weight": -0.0025,
+          "z_score": -0.12785800883537898
         },
         {
           "ticker": "MSFT",
           "target_weight": 0.0015,
-          "z_score": -2.5161992259942543
-        },
-        {
-          "ticker": "GS",
-          "target_weight": 0.0015,
-          "z_score": -2.062290324864433
+          "z_score": -2.4311267793672697
         },
         {
           "ticker": "MS",
           "target_weight": 0.0015,
-          "z_score": -2.0471869816588186
+          "z_score": -1.867796300486291
         },
         {
           "ticker": "NVDA",
           "target_weight": 0.0015,
-          "z_score": -1.962587431284064
+          "z_score": -1.6033695997137203
+        },
+        {
+          "ticker": "GS",
+          "target_weight": 0.0015,
+          "z_score": -1.5288377395361867
         },
         {
           "ticker": "UNH",
           "target_weight": 0.0015,
-          "z_score": -0.8848246235876139
-        },
-        {
-          "ticker": "TGT",
-          "target_weight": 0.0,
-          "z_score": 2.138801169195541
+          "z_score": -1.4116602734744557
         },
         {
           "ticker": "JPM",
           "target_weight": 0.0,
-          "z_score": -1.9461026727503643
-        },
-        {
-          "ticker": "COST",
-          "target_weight": 0.0,
-          "z_score": 1.308826657016614
-        },
-        {
-          "ticker": "MA",
-          "target_weight": 0.0,
-          "z_score": 1.2496474697536415
-        },
-        {
-          "ticker": "V",
-          "target_weight": 0.0,
-          "z_score": 1.2038344816314825
-        },
-        {
-          "ticker": "XLV",
-          "target_weight": 0.0,
-          "z_score": 0.8432806917472873
-        },
-        {
-          "ticker": "KO",
-          "target_weight": 0.0,
-          "z_score": 0.8391032045668336
-        },
-        {
-          "ticker": "XOM",
-          "target_weight": 0.0,
-          "z_score": -0.7599668198393192
-        },
-        {
-          "ticker": "XLE",
-          "target_weight": 0.0,
-          "z_score": -0.6609142264405732
-        },
-        {
-          "ticker": "PEP",
-          "target_weight": 0.0,
-          "z_score": 0.4697934559985095
+          "z_score": -2.540423383823271
         },
         {
           "ticker": "CVX",
           "target_weight": 0.0,
-          "z_score": -0.3059069967491748
+          "z_score": -2.391188080646367
         },
         {
-          "ticker": "JNJ",
+          "ticker": "XOM",
           "target_weight": 0.0,
-          "z_score": 0.1639114811954067
+          "z_score": -2.2588569834215746
+        },
+        {
+          "ticker": "XLE",
+          "target_weight": 0.0,
+          "z_score": -2.1105421226627263
         },
         {
           "ticker": "XLF",
           "target_weight": 0.0,
-          "z_score": 0.13774215976466983
+          "z_score": -2.084358276638795
+        },
+        {
+          "ticker": "JNJ",
+          "target_weight": 0.0,
+          "z_score": -1.454905266345046
+        },
+        {
+          "ticker": "XLV",
+          "target_weight": 0.0,
+          "z_score": -0.8470683551402309
+        },
+        {
+          "ticker": "KO",
+          "target_weight": 0.0,
+          "z_score": -0.3161445631391955
+        },
+        {
+          "ticker": "V",
+          "target_weight": 0.0,
+          "z_score": 0.2797172085655145
+        },
+        {
+          "ticker": "TGT",
+          "target_weight": 0.0,
+          "z_score": 0.18459342073201063
+        },
+        {
+          "ticker": "COST",
+          "target_weight": 0.0,
+          "z_score": -0.13089028054422627
+        },
+        {
+          "ticker": "MA",
+          "target_weight": 0.0,
+          "z_score": 0.11191898135748331
+        },
+        {
+          "ticker": "PEP",
+          "target_weight": 0.0,
+          "z_score": 0.01029051212819563
         }
       ]
     },
     "vrp": {
       "ticker": "SVXY",
       "target_weight": 0.0,
-      "roll_yield_pct": 2.32,
+      "roll_yield_pct": 3.07,
       "self_gate_active": true,
       "external_gate_action": "suspend"
     }
